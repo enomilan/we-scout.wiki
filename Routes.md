@@ -19,16 +19,16 @@ Edit comment
 Delete comment
 `DELETE /api/comment/:id`
 
-# Wishlist/Viewlist Routes
+# Watchlist/Viewlist Routes
 
-Get wishlist
-`GET /api/wishlist/:id`
+Get watchlist
+`GET /api/watchlist/:id`
 
-Post wishlisht
-`POST/api/wishlist/:id`
+Post watchlisht
+`POST/api/watchlist/:id`
 
-Delete wishlist
-`DELETE /api/wishlist:id`
+Delete watchlist
+`DELETE /api/watchlist:id`
 
 
 
