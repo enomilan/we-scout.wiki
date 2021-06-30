@@ -5,4 +5,5 @@ Splashpage
 Player/Comment page
 ![](https://i.imgur.com/JgqdUou.jpg)
 
-Wishlist page
+Watchlist page
+![](https://i.imgur.com/zobkCA4.png)
