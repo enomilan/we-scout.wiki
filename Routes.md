@@ -9,10 +9,13 @@ Get player
 
 Get comment
 `GET /api/comments/:id`
+
 Post comment
 `POST /api/comment/:id`
+
 Edit comment
 `PUT /api/comment/:id`
+
 Delete comment
 `DELETE /api/comment/:id`
 
@@ -20,8 +23,10 @@ Delete comment
 
 Get wishlist
 `GET /api/wishlist/:id`
+
 Post wishlisht
 `POST/api/wishlist/:id`
+
 Delete wishlist
 `DELETE /api/wishlist:id`
 
