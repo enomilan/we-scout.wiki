@@ -8,3 +8,5 @@ Scouting every player from all over the world in the comfort of your own home.
 [Routes](https://github.com/enomilan/we-scout/wiki/Routes)
 
 [DB SCHEMA](https://github.com/enomilan/we-scout/wiki/DB-Schema)
+
+[Wireframes](https://github.com/enomilan/we-scout/wiki/Wireframes)
