@@ -7,8 +7,8 @@ Demo account available to try the features
 # 2 Players
 Users need to be logged in to view the player's info, stats and video highlights
 
-# 3 Wishlist
-registered users can add or remove players on their wishlist
+# 3 Watchlist 
+registered users can add or remove players on their watchlist
 
 # 4 Comments
 Registered users/demo can post, edit, delete comments
