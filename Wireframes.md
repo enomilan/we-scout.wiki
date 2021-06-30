@@ -3,6 +3,6 @@ Splashpage
 
 
 Player/Comment page
-
+![](https://i.imgur.com/JgqdUou.jpg)
 
 Wishlist page
